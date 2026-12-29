@@ -7,7 +7,7 @@ export const profile = {
     'M.Tech student at IIT Patna, exploring language models and retrieval, and building intelligent software that solves real problems.',
   // Put your photo in public/images/ and change this path, e.g. 'images/portrait.png'.
   // A transparent-background PNG looks best on the black panel.
-  portrait: 'images/portrait3.jpg',
+  portrait: 'images/2511CS06_photo.jpg',
   quote: {
     text: 'The future belongs to those who understand problems deeply and build solutions that matter.',
     author: 'Abdul Khazmuddin',
