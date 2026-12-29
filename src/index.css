@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mist: #d6d6d6;
+  --color-ink: #050505;
+  --color-muted: #888888;
+  --color-slate: #3d3d3d; /* darker gray for readable text on light gray */
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-mist text-ink font-sans antialiased; }
+::selection { background: #050505; color: #fff; }
+:focus-visible { outline: 2px solid var(--color-muted); outline-offset: 3px; }
+
+@media (min-width: 1024px) {
+  .diagonal { clip-path: polygon(12% 0, 100% 0, 100% 100%, 0 100%); }
+}
+
+@media (min-width: 1280px) {
+  .diagonal { clip-path: polygon(16% 0, 100% 0, 100% 100%, 0 100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
