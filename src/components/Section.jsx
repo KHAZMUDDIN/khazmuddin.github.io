@@ -9,13 +9,11 @@ export function Reveal({ children, className = '', delay = 0 }) {
   )
 }
 
-export default function Section({ id, title, tone = 'bg-mist', children }) {
+export default function Section({ id, title, children }) {
   return (
-    <section id={id} className={`${tone} px-6 py-24 sm:px-10 lg:py-36`}>
-      <div className="mx-auto max-w-6xl">
-        <Reveal>
-          <h2 className="mb-14 max-w-3xl font-serif text-5xl leading-none tracking-tight sm:text-6xl">{title}</h2>
-        </Reveal>
+    <section id={id} className="px-6 sm:px-10">
+      <div className="mx-auto max-w-5xl border-t-4 border-rule py-16 lg:py-20">
+        <h2 className="mb-10 text-2xl font-extrabold sm:text-3xl">{title}</h2>
         {children}
       </div>
     </section>

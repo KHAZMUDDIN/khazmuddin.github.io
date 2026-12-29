@@ -8,10 +8,10 @@ const buttons = [['email', 'Email'], ['linkedin', 'LinkedIn'], ['github', 'GitHu
 export default function Contact() {
   const shown = buttons.filter(([key]) => configured.includes(key))
   return (
-    <section id="contact" className="px-6 py-28 text-center sm:px-10 lg:py-40">
-      <Reveal className="mx-auto max-w-4xl">
-        <h2 className="font-serif text-5xl leading-none tracking-tight sm:text-7xl">{profile.contact.heading}</h2>
-        <p className="mx-auto mt-8 max-w-2xl text-lg leading-8 text-slate">{profile.contact.description}</p>
+    <section id="contact" className="px-6 sm:px-10">
+      <Reveal className="mx-auto max-w-5xl border-t-4 border-rule py-20 text-center">
+        <h2 className="text-3xl font-extrabold sm:text-4xl">{profile.contact.heading}</h2>
+        <p className="mx-auto mt-8 max-w-2xl text-lg leading-8 text-muted">{profile.contact.description}</p>
         {shown.length > 0 && (
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             {shown.map(([key, label]) => {

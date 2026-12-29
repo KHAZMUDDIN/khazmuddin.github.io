@@ -7,9 +7,9 @@ export default function Skills() {
       <div className="grid gap-5 sm:grid-cols-2">
         {skills.map((group, i) => (
           <Reveal key={group.title} delay={(i % 2) * 0.1}>
-            <article className="group h-full rounded-2xl border border-ink/15 p-8 transition duration-300 hover:-translate-y-1 hover:bg-ink hover:text-white sm:p-10">
-              <h3 className="mb-6 font-serif text-3xl leading-tight">{group.title}</h3>
-              <ul className="space-y-3 text-slate transition-colors group-hover:text-mist">
+            <article className="h-full border border-line p-8 transition duration-300 hover:-translate-y-1 hover:border-ink">
+              <h3 className="mb-6 text-xl font-bold leading-tight">{group.title}</h3>
+              <ul className="space-y-3 text-muted">
                 {group.items.map((item) => <li key={item}>{item}</li>)}
               </ul>
             </article>
